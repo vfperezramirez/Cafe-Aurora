@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora - Contacto</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        :root {
+            /* Colores */
+            --cafe-oscuro: #3e2723; /* Color principal oscuro */
+            --crema-claro: #faf3E0; /* Color de fondo claro */
+            --verde-acento: darkgreen; /* Color de acento */
+            /* Fuentes */
+            --font-principal: 'Montserrat', sans-serif;
+            --font-secundaria: 'Lato', sans-serif;
+            --font-titulo: 'Dancing Script', cursive;
+        }
+
+        body {
+            background-color: var(--crema-claro);
+            font-family: var(--font-secundaria);
+            color: var(--cafe-oscuro);
+        }
+
+        .navbar-brand, .nav-link, .footer-link {
+            color: var(--cafe-oscuro) !important;
+            font-family: var(--font-principal);
+            font-weight: 500;
+        }
+
+        .navbar {
+            background-color: var(--crema-claro) !important;
+            border-bottom: 2px solid var(--verde-acento);
+        }
+
+        .header-title {
+            font-family: var(--font-titulo);
+            color: var(--verde-acento);
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .bg-primary-custom {
+            background-color: var(--cafe-oscuro) !important;
+        }
+
+        .text-primary-custom {
+            color: var(--cafe-oscuro) !important;
+        }
+        
+        .btn-primary-custom {
+            background-color: var(--verde-acento);
+            border-color: var(--verde-acento);
+            color: white;
+        }
+        
+        .btn-primary-custom:hover {
+            background-color: #004d00; /* Tono más oscuro de darkgreen */
+            border-color: #004d00;
+        }
+        
+        /* --- CÓDIGO AÑADIDO PARA MAPA RESPONSIVO --- */
+        .map-responsive {
+            overflow: hidden;
+            padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+            position: relative;
+            height: 0;
+            border: 2px solid var(--verde-acento); 
+            border-radius: 8px; 
+        }
+
+        .map-responsive iframe {
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+        }
+        /* ------------------------------------------ */
+    </style>
+</head>
+<body>
+    
+     <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid">
+        <a class="navbar-brand display-hero fs-3" href="index copia.html">Café Aurora</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto"> <li class="nav-item">
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu_copia2.html">Menú</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nuestra_historia_copia.html">Sobre Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto copia.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="header-title display-4">¡Contáctanos!</h1>
+            <p class="lead text-primary-custom">Estamos felices de escucharte, déjanos un mensaje o visítanos.</p>
+        </div>
+
+        <div class="row">
+            
+            <div class="col-md-6 mb-4">
+                <div class="p-4 bg-white shadow-sm rounded h-100">
+                    <h2 class="text-primary-custom mb-4 border-bottom pb-2">Nuestra Ubicación y Horario</h2>
+                    <p class="mb-1"><i class="fas fa-map-marker-alt text-danger me-2"></i>Dirección: Calle de los Sabores #123, Centro Histórico, Ciudad Aurora, MX</p>
+                    <p class="mb-1"><i class="fas fa-clock text-info me-2"></i> Horario: Lunes a domingo – 8:00 am a 9:00 pm</p>
+                    <hr>
+                    <h2 class="text-primary-custom mb-4 border-bottom pb-2">Contáctanos Directamente</h2>
+                    <p class="mb-1"><i class="fas fa-phone-alt text-success me-2"></i>Teléfono: +52 (123) 456 7890</p>
+                    <p class="mb-1"><i class="fas fa-envelope text-warning me-2"></i>Correo: contacto@cafeteriaaurora.com</p>
+                    <p class="mb-1"><i class="fab fa-whatsapp text-success me-2"></i>WhatsApp: +52 (123) 456 7891</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="p-4 bg-primary-custom text-white shadow-lg rounded">
+                    <h2 class="mb-4">Formulario de Contacto</h2>
+                    <p class="text-white-50">Déjanos tu mensaje y te responderemos lo más pronto posible.</p>
+                    
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="nombreInput" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombreInput" placeholder="Tu Nombre" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="correoelectronico@example.com" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="mensajeTextarea" class="form-label">Tu Mensaje o Consulta</label>
+                            <textarea class="form-control" id="mensajeTextarea" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary-custom w-100 mt-3">Enviar Mensaje</button>
+                    </form>
+                    
+                    <div id="successMessage" class="alert alert-success mt-3 text-center" style="display:none;" role="alert">
+                        <i class="fas fa-check-circle"></i> ¡Mensaje enviado con éxito! Te contactaremos pronto.
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12">
+                <h2 class="text-primary-custom mb-4 border-bottom pb-2 text-center">Encuéntranos en el Mapa</h2>
+                <div class="map-responsive">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3856.8854363873324!2d-100.74316967048256!3d20.923766140816504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842b517305cce3a5%3A0x27dab62a5ba25e5b!2sCaf%C3%A9%20de%20la%20Aurora!5e0!3m2!1ses-419!2smx!4v1761142255769!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        </main>
+    
+    <footer class="bg-primary-custom text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-verde-acento" style="color: var(--verde-acento);">Café Aurora</h5>
+                    <p>
+                        "Tu rincón de café y tranquilidad."
+                    </p>
+                </div>
+                
+                <hr class="w-100 clearfix d-md-none" />
+                
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold" style="color: var(--verde-acento);">Información de Contacto</h5>
+                    <p><i class="fas fa-home me-3"></i> Calle de los Sabores #123</p>
+                    <p><i class="fas fa-envelope me-3"></i> contacto@cafeteriaaurora.com</p>
+                    <p><i class="fas fa-phone me-3"></i> +52 (123) 456 7890</p>
+                </div>
+                
+                <hr class="w-100 clearfix d-md-none" />
+
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3 text-center">
+                    <h5 class="text-uppercase mb-4 fw-bold" style="color: var(--verde-acento);">Síguenos</h5>
+                    <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <hr class="my-3" style="border-color: var(--verde-acento);"/>
+            
+            <div class="row d-flex align-items-center">
+                <div class="col-md-7 col-lg-8 text-center text-md-start">
+                    <p class="text-center text-md-start">
+                        © 2025 Café Aurora. Todos los derechos reservados.
+                    </p>
+                </div>
+                <div class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end">
+                    <a href="#" class="text-white text-decoration-none mx-2">Términos</a>
+                    <a href="#" class="text-white text-decoration-none mx-2">Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            // Evita que el formulario se envíe realmente al servidor y recargue la página
+            event.preventDefault();
+            
+            // Oculta el formulario
+            this.style.display = 'none';
+            
+            // Muestra el mensaje de éxito
+            document.getElementById('successMessage').style.display = 'block';
+        });
+    </script>
+</body>
+</html>

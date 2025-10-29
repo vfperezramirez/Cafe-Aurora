@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora - Sabores que iluminan tus sentidos</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        :root {
+            /* Colores */
+            --cafe-oscuro: #3e2723; /* Color principal oscuro */
+            --crema-claro: #faf3E0; /* Color de fondo claro */
+            --verde-acento: darkgreen; /* Color de acento */
+            /* Fuentes */
+            --font-principal: 'Montserrat', sans-serif;
+            --font-secundaria: 'Lato', sans-serif;
+            --font-titulo: 'Dancing Script', cursive;
+        }
+
+        body {
+            background-color: var(--crema-claro);
+            font-family: var(--font-secundaria);
+            color: var(--cafe-oscuro);
+        }
+
+        .navbar-brand, .nav-link, .footer-link {
+            color: var(--cafe-oscuro) !important;
+            font-family: var(--font-principal);
+            font-weight: 500;
+        }
+
+        .navbar {
+            background-color: var(--crema-claro) !important;
+            border-bottom: 2px solid var(--verde-acento);
+        }
+
+        .display-hero {
+            font-family: var(--font-titulo);
+            color: var(--verde-acento);
+            font-size: 4rem;
+            font-weight: 700;
+        }
+        
+        .bg-primary-custom {
+            background-color: var(--cafe-oscuro) !important;
+        }
+        
+        .btn-acento {
+            background-color: var(--verde-acento);
+            border-color: var(--verde-acento);
+            color: white;
+            font-weight: bold;
+        }
+        
+        .btn-acento:hover {
+            background-color: #004d00; /* Tono más oscuro de darkgreen */
+            border-color: #004d00;
+        }
+
+        .carousel-caption {
+            background-color: rgba(62, 39, 35, 0.75); /* Fondo semitransparente del color oscuro */
+            border-radius: 5px;
+            padding: 10px;
+        }
+        
+        .section-title {
+            font-family: var(--font-principal);
+            color: var(--cafe-oscuro);
+        }
+        .card-img-menu {
+    /* Puedes ajustar el valor de 200px para una altura más adecuada */
+    height: 200px; 
+    
+    /* ESTO ES CLAVE: Recorta los lados para cubrir el espacio sin estirar la imagen */
+    object-fit: cover; 
+    
+    /* Asegura el ancho completo */
+    width: 100%; 
+}
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid">
+        <a class="navbar-brand display-hero fs-3" href="index copia.html">Café Aurora</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto"> <li class="nav-item">
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu_copia2.html">Menú</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nuestra_historia_copia.html">Sobre Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto copia.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+    <main>
+
+        <div class="p-5 text-center bg-white border-bottom border-secondary" style="background-color: var(--crema-claro) !important;">
+            <div class="container-fluid py-5">
+              <h1 class="display-hero mb-3">Aurora</h1>
+              <p class="fs-4 lead" style="color: var(--cafe-oscuro);">Sabores que iluminan tus sentidos.</p>
+              <a class="btn btn-acento btn-lg mt-3" href="menú.html" role="button">Ver Nuestro Menú</a>
+            </div>
+        </div>
+
+        <section class="container my-5">
+            <h2 class="text-center mb-4 section-title"> Recomendaciones de la Casa </h2>
+            
+            <div id="carouselExampleCaptions" class="carousel slide carousel-dark" data-bs-ride="carousel" style="max-width: 900px; margin: auto;">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              <div class="carousel-inner rounded-3 shadow-lg">
+                <div class="carousel-item active">
+                  <img src="https://periodicocorreo.com.mx/core/correo/assets/images/2025/06/17/latte-casero-con-canela-y-vainilla-jkYODU78V.jpg"  class="d-block w-100" alt="Latte Aurora">
+                  <div class="carousel-caption d-none d-md-block text-white">
+                    <h5>Latte Aurora</h5>
+                    <p>Una mezcla suave con un toque de vainilla y canela.</p>
+                    <a href="menú.html" class="btn btn-sm btn-acento">Ver en Menú</a>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="https://www.aboutcoffee.org/wp-content/uploads/2024/10/jar-of-homemade-cold-brew-sweating-jar.jpg" class="d-block w-100" alt="Cold Brew">
+                  <div class="carousel-caption d-none d-md-block text-white">
+                    <h5>Cold Brew</h5>
+                    <p>Café infusionado en frío durante 18 horas para un sabor refrescante y único.</p>
+                    <a href="menú.html" class="btn btn-sm btn-acento">Ver en Menú</a>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="https://img.freepik.com/fotos-premium/taza-cafe-galleta-chocolate-ella_1086710-17506.jpg" class="d-block w-100" alt="Mocha Aurora con Avellana Tostada">
+                  <div class="carousel-caption d-none d-md-block text-white">
+                    <h5>Mocha Aurora con Avellana Tostada</h5>
+                    <p>Un espresso intenso con chocolate artesanal y un toque de avellana que deleita cada sorbo.</p>
+                    <a href="menú.html" class="btn btn-sm btn-acento">Ver en Menú</a>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="p-5 text-center text-white rounded-3 shadow-sm h-100" style="background-color: var(--cafe-oscuro);">
+                        <i class="fas fa-map-marker-alt fa-3x mb-3" style="color: var(--verde-acento);"></i>
+                        <h3 class="fw-bold">Visítanos Hoy</h3>
+                        <p>Encuentra tu rincón de tranquilidad en el Centro Histórico.</p>
+                        <a href="contacto.html" class="btn btn-outline-light mt-2">Ver Dirección y Horarios</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="p-5 text-center rounded-3 shadow-sm h-100" style="background-color: var(--crema-claro); border: 2px solid var(--verde-acento);">
+                        <i class="fas fa-mug-hot fa-3x mb-3" style="color: var(--verde-acento);"></i>
+                        <h3 class="fw-bold section-title">¡No te pierdas nada!</h3>
+                        <p style="color: var(--cafe-oscuro);">Síguenos para conocer promociones y nuevos productos.</p>
+                        <a href="https://www.instagram.com" target="_blank" class="btn btn-acento mt-2">Síguenos en Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="bg-primary-custom text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold" style="color: var(--verde-acento);">Café Aurora</h5>
+                    <p>"Tu rincón de café y tranquilidad."</p>
+                    <p class="small text-white-50">Esta es información adicional que complementa al tema principal: menú completo, nuestros baristas y promociones en redes sociales.</p>
+                </div>
+                
+                <hr class="w-100 clearfix d-md-none" />
+                
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold" style="color: var(--verde-acento);">Descubre más</h5>
+                    <p><a href="menú.html" class="text-white text-decoration-none">Menú Completo</a></p>
+                    <p><a href="nuestra_historia.html" class="text-white text-decoration-none">Nuestra Historia</a></p>
+                    <p><a href="contacto.html" class="text-white text-decoration-none">Contacto</a></p>
+                </div>
+                
+                <hr class="w-100 clearfix d-md-none" />
+
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3 text-center">
+                    <h5 class="text-uppercase mb-4 fw-bold" style="color: var(--verde-acento);">Contacto</h5>
+                    <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <hr class="my-3" style="border-color: var(--verde-acento);"/>
+            
+            <div class="row d-flex align-items-center">
+                <div class="col-md-7 col-lg-8 text-center text-md-start">
+                    <p class="text-center text-md-start">
+                        © 2025 Café Aurora. Todos los derechos reservados. | Contacto: info@cafeteriaaurora.com
+                    </p>
+                </div>
+                <div class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end">
+                    <a href="#" class="text-white text-decoration-none mx-2">Aviso de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
